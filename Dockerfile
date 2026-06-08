@@ -7,7 +7,7 @@ WORKDIR /app
 COPY package*.json ./
 
 # Instala todas as dependências do projeto
-RUN npm ci
+RUN npm install
 
 # Copia o restante dos arquivos do código-fonte
 COPY . .
