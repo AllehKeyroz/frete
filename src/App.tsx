@@ -7,8 +7,8 @@ import { Truck, Settings, HelpCircle, X, BookOpen, Calculator } from 'lucide-rea
 export default function App() {
   // Config com valores iniciais: 1500 km, R$ 10.000
   const [config, setConfig] = useState<ConfiguracaoViagem>({
-    distanciaTotal: 1500,
-    valorTotal: 10000,
+    distanciaTotal: 0,
+    valorTotal: 0,
   });
 
   // Estado para controlar a exibição do modal de explicação
