@@ -1,0 +1,6 @@
+{
+  "name": "Calculadora de Rateio de Frete",
+  "description": "Uma ferramenta profissional para calcular e ratear proporcionalmente o custo total do frete entre diferentes pacotes (por peso, dimensões, volume cubado e distância percorrida).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
