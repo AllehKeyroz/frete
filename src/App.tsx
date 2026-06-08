@@ -14,32 +14,7 @@ export default function App() {
   // Estado para controlar a exibição do modal de explicação
   const [modalExplicacaoAberto, setModalExplicacaoAberto] = useState(false);
 
-  // Paradas iniciais (exemplo solicitado pelo usuário)
-  // - A: 400 km, 200 kg
-  // - B: 800 km, 600 kg
-  // - C: 1500 km (fim da rota), 1200 kg
-  const paradasIniciais: Parada[] = [
-    {
-      id: 'parada-a',
-      identificacao: 'Pacote A (Parada 1)',
-      quilometragem: 400,
-      peso: 200,
-    },
-    {
-      id: 'parada-b',
-      identificacao: 'Pacote B (Parada 2)',
-      quilometragem: 800,
-      peso: 600,
-    },
-    {
-      id: 'parada-c',
-      identificacao: 'Pacote C (Parada 3 / Destino Final)',
-      quilometragem: 1500,
-      peso: 1200,
-    },
-  ];
-
-  const [paradas, setParadas] = useState<Parada[]>(paradasIniciais);
+  const [paradas, setParadas] = useState<Parada[]>([]);
 
   // Manipuladores de eventos
   const handleAdicionarParada = (novaParada: Omit<Parada, 'id'>) => {
